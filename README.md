@@ -101,3 +101,6 @@ Paste your Gemini API key in the sidebar. No key is stored in the code.
 ## Built with
 
 Python, Gemini API, pandas. Code was written with help from Claude; I collected the data, verified the labels and ran the experiments.
+
+![App screenshot](screenshot.png)
+
