@@ -87,6 +87,17 @@ python test.py      # expects 18 checked test postings
 
 The posting texts and results are not included because they contain third-party content and contact details.
 
+## Web app
+
+A Streamlit interface: paste a posting and get the structured record.
+
+```
+pip install -U streamlit google-genai pandas
+python -m streamlit run app.py
+```
+
+Paste your Gemini API key in the sidebar. No key is stored in the code.
+
 ## Built with
 
 Python, Gemini API, pandas. Code was written with help from Claude; I collected the data, verified the labels and ran the experiments.
